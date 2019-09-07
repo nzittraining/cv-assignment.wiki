@@ -4,3 +4,13 @@
 * Fill out index.html with the content and HTML tags for [John Roberts’ online CV](https://nzittraining.wixsite.com/cv-assignment), excluding the section of CONTACT ME
 * Commit your code and make a PR from your working branch to the original lesson-1 branch
 * Refactor your code and update the PR based on the review comment giving by the lecturers
+
+## Lesson 2
+* Delete your cloned repository and clone the origin again to a brand-new repository by following the work flow of assignment-1. Then, your new repository will include the lesson-2 branch
+* Checkout to the lesson-2 branch
+* Construct QUICK ID section with table elements
+* Construct CONTACT ME section with form elements
+* Add ID and Class properties to HTML tags for the whole webpage
+* Follow the design to style the two sections with the basic CSS styles that we learnt, such as the font, background, color, border and width, height, line-height and etc.
+* Make a PR to the original lesson-2 branch once all the tasks are done
+
