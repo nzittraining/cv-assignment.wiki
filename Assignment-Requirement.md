@@ -6,12 +6,10 @@
 * Refactor your code and update the PR based on the review comment giving by the lecturers
 
 ## Lesson 2
-* Delete your cloned repository (`Your repository -> Settings -> Delete this repository`) and clone [the origin](https://github.com/nzittraining/cv-assignment) again to a brand-new repository by following the work flow of assignment-1. Then, your new repository will include the lesson-2 branch
+* [Delete your cloned repository](https://help.github.com/en/articles/deleting-a-repository) and clone [the origin](https://github.com/nzittraining/cv-assignment) again to a brand-new repository by following the work flow of assignment-1. Then, your new repository will include the lesson-2 branch
 * Checkout to the **lesson-2 branch**
 * Construct QUICK ID section with table elements
 * Construct CONTACT ME section with form elements
 * Add ID and Class properties to HTML tags for the whole webpage
 * Follow [the design](https://drive.google.com/file/d/1RCa4m6ScEf5vzu-o8unXdewZ1KLE1yIX/view?usp=drive_open) to style the two sections with the basic CSS styles that we learnt, such as the font, background, color, border and width, height, line-height and etc.
 * Make a PR to the original lesson-2 branch once all the tasks are done
-
-
