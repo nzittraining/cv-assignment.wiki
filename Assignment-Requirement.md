@@ -5,6 +5,8 @@
 * Commit your code and make a PR from your working branch to the original lesson-1 branch
 * Refactor your code and update the PR based on the review comment giving by the lecturers
 
+Example Answer: [https://github.com/nzittraining/cv-assignment/pull/25](https://github.com/nzittraining/cv-assignment/pull/25)
+
 ## Lesson 2
 * [Delete your cloned repository](https://help.github.com/en/articles/deleting-a-repository) and clone [the origin](https://github.com/nzittraining/cv-assignment) again to a brand-new repository by following the work flow of assignment-1. Then, your new repository will include the lesson-2 branch
 * Checkout to the **lesson-2 branch**
