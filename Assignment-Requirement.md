@@ -6,7 +6,7 @@
 * Refactor your code and update the PR based on the review comment giving by the lecturers
 
 ___
-Example answer: [https://github.com/nzittraining/cv-assignment/pull/25](https://github.com/nzittraining/cv-assignment/pull/25)
+* Example answer: [https://github.com/nzittraining/cv-assignment/pull/25](https://github.com/nzittraining/cv-assignment/pull/25)
 
 ## Lesson 2
 * [Delete your cloned repository](https://help.github.com/en/articles/deleting-a-repository) and clone [the origin](https://github.com/nzittraining/cv-assignment) again to a brand-new repository by following the workflow of assignment-1. Then, your new repository will include the lesson-2 branch
@@ -18,8 +18,8 @@ Example answer: [https://github.com/nzittraining/cv-assignment/pull/25](https://
 * Make a PR to the original lesson-2 branch once all the tasks are done
 
 ___
-Design image: [https://drive.google.com/file/d/1RCa4m6ScEf5vzu-o8unXdewZ1KLE1yIX/view?usp=drive_open](https://drive.google.com/file/d/1RCa4m6ScEf5vzu-o8unXdewZ1KLE1yIX/view?usp=drive_open)
-Example answer: [https://github.com/nzittraining/cv-assignment/pull/36](https://github.com/nzittraining/cv-assignment/pull/36)
+* Design image: [https://drive.google.com/file/d/1RCa4m6ScEf5vzu-o8unXdewZ1KLE1yIX/view?usp=drive_open](https://drive.google.com/file/d/1RCa4m6ScEf5vzu-o8unXdewZ1KLE1yIX/view?usp=drive_open)
+* Example answer: [https://github.com/nzittraining/cv-assignment/pull/36](https://github.com/nzittraining/cv-assignment/pull/36)
 
 ## Lesson 3
 [Delete your cloned repository](https://help.github.com/en/articles/deleting-a-repository) and clone [the origin](https://github.com/nzittraining/cv-assignment) to a brand-new repository
@@ -30,4 +30,4 @@ Example answer: [https://github.com/nzittraining/cv-assignment/pull/36](https://
 * Complete a two-columns layout for QUICK ID and CONTACT ME sections by using flexbox
 * Make a PR to the original lesson-3 branch once all the tasks are done
 ___
-Design image: https://drive.google.com/open?id=1gC3qvDynFtOY38SKW6Y4uCnFt9T_LJiq
+* Design image: https://drive.google.com/open?id=1gC3qvDynFtOY38SKW6Y4uCnFt9T_LJiq
