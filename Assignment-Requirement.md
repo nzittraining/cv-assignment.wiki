@@ -22,7 +22,7 @@ ___
 * Example answer: https://github.com/nzittraining/cv-assignment/pull/36
 
 ## Lesson 3
-[Delete your cloned repository](https://help.github.com/en/articles/deleting-a-repository) and clone [the origin](https://github.com/nzittraining/cv-assignment) to a brand-new repository
+* [Delete your cloned repository](https://help.github.com/en/articles/deleting-a-repository) and clone [the origin](https://github.com/nzittraining/cv-assignment) to a brand-new repository
 * Checkout to the `lesson-3 branch`
 * Run `npm install` for the new dependencies
 * Implement the fixed header with its left and right content
