@@ -13,3 +13,9 @@
 11. Commit all staged changes: `git commit -m <your_message>`. It would be good if you can follow industry [commit message conventions](https://www.conventionalcommits.org/en/v1.0.0-beta.4/);
 12. Now use `git push` to push your changes to your Github remote branch;
 13. Go to Github, find `branch` dropdown list on left-top conner, switch to the lesson branch then click `New pull request`. Make sure the pull request is from your repo/lesson branch to nzittraining/lesson branch;
+
+___
+## Reference
+- [A Video Git Tutorial for Beginners: Command-Line Fundamentals](https://www.youtube.com/watch?v=HVsySz-h9r4)
+- [git - the simple guide](https://rogerdudler.github.io/git-guide/)
+- [GitHub Desktop 2.0 -- Easy Mode Version Control](https://rogerdudler.github.io/git-guide/)
