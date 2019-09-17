@@ -18,4 +18,4 @@ ___
 ## Reference
 - [A Video Git Tutorial for Beginners: Command-Line Fundamentals](https://www.youtube.com/watch?v=HVsySz-h9r4)
 - [git - the simple guide](https://rogerdudler.github.io/git-guide/)
-- [GitHub Desktop 2.0 -- Easy Mode Version Control](https://rogerdudler.github.io/git-guide/)
+- [GitHub Desktop 2.0 -- Easy Mode Version Control](https://www.youtube.com/watch?v=S7f8qJscmRE)
