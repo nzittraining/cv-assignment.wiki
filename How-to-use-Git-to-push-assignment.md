@@ -1,5 +1,5 @@
 ## How to submit your assignment
-0. Install git and register [Github](https://github.com/) account;
+0. [Install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) if you don't have it already, also make sure you've register a [Github](https://github.com/) account;
 1. Delete previous `cv-assignment` repository(repo) of assignment on Github;
 2. Archive or delete the cloned codebase from your local so you can start fresh.
 3. **Fork** the `cv-assignment` repo from our [official Github](https://github.com/nzittraining/cv-assignment) address;
